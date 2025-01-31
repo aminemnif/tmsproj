@@ -1,8 +1,8 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Insight AI Project',
-  author: 'Insight Builders',
-  headerTitle: 'AI Project Blog',
+  title: 'SynapTech Blog',
+  author: 'SynapTech',
+  headerTitle: '',
   description: 'A blog created to summarize the AI project',
   language: 'en-us',
   theme: 'system', // system, dark or light
